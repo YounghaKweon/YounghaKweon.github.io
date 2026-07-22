@@ -31,6 +31,7 @@ export const projects = [
     github: "https://github.com/YounghaKweon/Airport-Translation-Model",
     demo: null,
     highlight: "Calvin Hackathon 2025 — built for real-world traveler accessibility.",
+    inProgress: false,
   },
   {
     title: "Pizza-Choice",
@@ -39,6 +40,7 @@ export const projects = [
     github: "https://github.com/YounghaKweon/cs336",
     demo: null,
     highlight: "Full-stack course project with real-time Firebase sync.",
+    inProgress: false,
   },
   {
     title: "AI Course Advisor",
@@ -47,6 +49,7 @@ export const projects = [
     github: null,
     demo: null,
     highlight: "Full test suite with pytest.",
+    inProgress: false,
   },
   {
     title: "CCEL Reader's Tools",
@@ -55,5 +58,13 @@ export const projects = [
     github: null,
     demo: null,
     highlight: "Calvin senior project — real institutional codebase, built with a teammate.",
+    inProgress: false,
   },
 ];
+
+export const currentProject = {
+  title: "Course Advisor RAG Upgrade",
+  description: "Rebuilding the AI Course Advisor on a RAG pipeline — embedding Calvin's full course catalog into a vector store so the chatbot retrieves semantically relevant courses before generating a response. Moves recommendations from LLM memory alone to answers grounded in real, up-to-date course data.",
+  tech: ["Python", "RAG", "Gemini API", "Vector DB"],
+  github: null,
+};
