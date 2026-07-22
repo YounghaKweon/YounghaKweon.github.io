@@ -12,24 +12,26 @@ export default function Projects() {
         }`}
     >
       <div className="max-w-5xl">
-        <p className="text-sm font-mono text-blue-400 mb-3 tracking-widest uppercase">Projects</p>
+        <p className="text-xs font-mono text-cyan-500 mb-3 tracking-[0.3em] uppercase border-l-2 border-cyan-500 pl-3">
+          Projects
+        </p>
         <h2 className="text-3xl md:text-4xl font-bold text-white mb-12">Things I've built</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project) => (
             <div
               key={project.title}
-              className="bg-white/5 backdrop-blur-sm rounded-xl border border-white/10 p-6 flex flex-col hover:border-blue-500/50 hover:bg-white/10 transition-all duration-300"
+              className="bg-white/[0.03] backdrop-blur-sm rounded-xl border border-white/8 p-6 flex flex-col hover:border-cyan-500/40 hover:bg-white/[0.06] hover:shadow-lg hover:shadow-cyan-500/5 transition-all duration-300"
             >
               <h3 className="font-semibold text-white mb-2">{project.title}</h3>
               <p className="text-sm text-slate-400 leading-relaxed mb-4 flex-grow">
                 {project.description}
               </p>
-              <p className="text-xs text-blue-400 italic mb-4">{project.highlight}</p>
+              <p className="text-xs text-cyan-500/70 italic mb-4">{project.highlight}</p>
               <div className="flex flex-wrap gap-2 mb-4">
                 {project.tech.map((t) => (
                   <span
                     key={t}
-                    className="text-xs bg-blue-500/10 text-blue-300 px-2 py-1 rounded-md border border-blue-500/20"
+                    className="text-xs bg-cyan-500/10 text-cyan-300 px-2 py-1 rounded-md border border-cyan-500/20"
                   >
                     {t}
                   </span>
@@ -40,7 +42,7 @@ export default function Projects() {
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-slate-500 hover:text-white transition-colors"
+                  className="text-sm text-slate-500 hover:text-cyan-400 transition-colors"
                 >
                   GitHub →
                 </a>

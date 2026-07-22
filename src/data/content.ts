@@ -7,6 +7,15 @@ export const personalInfo = {
   location: "Grand Rapids, MI",
 };
 
+export const certifications = [
+  {
+    name: "Azure Fundamentals",
+    code: "AZ-900",
+    issuer: "Microsoft",
+    validationUrl: "https://learn.microsoft.com/api/credentials/share/en-us/YounghaKweon-3858/3D3EF8E1BAA73AE3?sharingId=BBCE55E8E873C109",
+  },
+];
+
 export const skills = {
   languages: ["Python", "C++", "TypeScript", "JavaScript"],
   frameworks: ["React", "Angular", "Flask", "Expo"],
@@ -16,27 +25,35 @@ export const skills = {
 
 export const projects = [
   {
-    title: "CCEL Reader's Tools",
-    description: "Full-stack integration for a legacy PHP codebase. Built a Python/React API bridge and embedded AI chatbot UI components to modernize the architecture.",
-    tech: ["PHP", "Python", "React"],
-    github: null,
+    title: "Airport Translation Model",
+    description: "Real-time translation tool for airport announcements built at Calvin Hackathon 2025. Captures spoken announcements via Web Speech API and outputs multilingual translations to a downloadable XLSX file — no server required.",
+    tech: ["React", "Web Speech API", "XLSX"],
+    github: "https://github.com/YounghaKweon/Airport-Translation-Model",
     demo: null,
-    highlight: "Calvin senior project — real institutional codebase, built with a teammate.",
+    highlight: "Calvin Hackathon 2025 — built for real-world traveler accessibility.",
   },
   {
-    title: "Amanu AI Note Analyzer",
-    description: "Web app that transcribes lecture audio and uses Gemini API with prompt engineering to synthesize notes into formatted study guides.",
-    tech: ["Python", "JavaScript", "Gemini API"],
-    github: null,
+    title: "Pizza-Choice",
+    description: "Team web app for collaborative pizza order management built with Angular and real-time Firebase sync. Course project covering component-based architecture and live database integration.",
+    tech: ["Angular", "Firebase"],
+    github: "https://github.com/YounghaKweon/cs336",
     demo: null,
-    highlight: "Applied structured JSON prompt engineering for consistent output.",
+    highlight: "Full-stack course project with real-time Firebase sync.",
   },
   {
-    title: "AI Course Recommendation Chatbot",
-    description: "NLP-powered chatbot that recommends university courses based on student preferences, validated with a pytest test suite.",
+    title: "AI Course Advisor",
+    description: "NLP-powered chatbot that recommends Calvin University courses based on student preferences, validated with a pytest test suite.",
     tech: ["Python", "ML", "Gemini API"],
     github: null,
     demo: null,
     highlight: "Full test suite with pytest.",
+  },
+  {
+    title: "CCEL Reader's Tools",
+    description: "Contributed to modernizing the CCEL platform by building a Python REST API bridge within an existing PHP codebase and developing embedded React chatbot components to enable AI-powered reader assistance.",
+    tech: ["PHP", "Python", "React"],
+    github: null,
+    demo: null,
+    highlight: "Calvin senior project — real institutional codebase, built with a teammate.",
   },
 ];

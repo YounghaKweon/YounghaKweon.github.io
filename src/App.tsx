@@ -7,7 +7,7 @@ import Contact from './sections/Contact';
 
 function App() {
   return (
-    <div className="font-sans bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 min-h-screen">
+    <div className="font-sans bg-zinc-950 min-h-screen bg-grid">
       <Navbar />
       <main className="pt-16">
         <Hero />

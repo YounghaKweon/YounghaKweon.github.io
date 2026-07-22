@@ -13,18 +13,6 @@ const coursework = [
     github: "https://github.com/YounghaKweon/EventShpere",
     note: "Team of 5 · Mobile App",
   },
-  {
-    title: "Pizza-Choice",
-    tech: ["Angular", "Firebase"],
-    github: "https://github.com/YounghaKweon/cs336",
-    note: null,
-  },
-  {
-    title: "Come on Time",
-    tech: ["React", "Web Speech API", "XLSX"],
-    github: "https://github.com/YounghaKweon/Airport-Translation-Model",
-    note: "Calvin Hackathon 2025",
-  },
 ];
 
 export default function About() {
@@ -38,14 +26,15 @@ export default function About() {
         }`}
     >
       <div className="max-w-4xl">
-        <p className="text-sm font-mono text-blue-400 mb-3 tracking-widest uppercase">About</p>
+        <p className="text-xs font-mono text-cyan-500 mb-3 tracking-[0.3em] uppercase border-l-2 border-cyan-500 pl-3">
+          About
+        </p>
         <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
           Built for teamwork.
           <br /> Trained under pressure.
         </h2>
         <div className="grid md:grid-cols-2 gap-12">
 
-          {/* Left column: bio text */}
           <div className="space-y-4 text-slate-400 leading-relaxed">
             <p>
               I'm a Computer Science student at Calvin University in Grand Rapids, MI,
@@ -67,31 +56,28 @@ export default function About() {
             </p>
           </div>
 
-          {/* Right column: compact stats + coursework side by side on large screens */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 
-            {/* Compact stat cards */}
             <div>
               <h3 className="text-xs font-mono text-slate-500 uppercase tracking-widest mb-3">
                 Overview
               </h3>
               <div className="space-y-3">
-                <div className="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                <div className="bg-white/[0.03] backdrop-blur-sm p-3 rounded-xl border border-white/8 hover:border-cyan-500/20 transition-colors">
                   <p className="text-xl font-bold text-white">1,600+</p>
                   <p className="text-xs text-slate-400 mt-0.5">Recruits trained as Drill Sergeant</p>
                 </div>
-                <div className="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
-                  <p className="text-xl font-bold text-white">4</p>
-                  <p className="text-xs text-slate-400 mt-0.5">AI-powered projects shipped in the last year</p>
+                <div className="bg-white/[0.03] backdrop-blur-sm p-3 rounded-xl border border-white/8 hover:border-cyan-500/20 transition-colors">
+                  <p className="text-xl font-bold text-white">5</p>
+                  <p className="text-xs text-slate-400 mt-0.5">Team projects built at Calvin</p>
                 </div>
-                <div className="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                <div className="bg-white/[0.03] backdrop-blur-sm p-3 rounded-xl border border-white/8 hover:border-cyan-500/20 transition-colors">
                   <p className="text-xl font-bold text-white">Bilingual</p>
                   <p className="text-xs text-slate-400 mt-0.5">English & Korean — fluent in both</p>
                 </div>
               </div>
             </div>
 
-            {/* Coursework projects */}
             <div>
               <h3 className="text-xs font-mono text-slate-500 uppercase tracking-widest mb-3">
                 Coursework
@@ -100,14 +86,14 @@ export default function About() {
                 {coursework.map((proj) => (
                   <div
                     key={proj.title}
-                    className="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10"
+                    className="bg-white/[0.03] backdrop-blur-sm p-3 rounded-xl border border-white/8 hover:border-cyan-500/20 transition-colors"
                   >
                     {proj.github ? (
                       <a
                         href={proj.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm font-medium text-white hover:text-blue-300 transition-colors"
+                        className="text-sm font-medium text-white hover:text-cyan-300 transition-colors"
                       >
                         {proj.title} →
                       </a>
@@ -121,7 +107,7 @@ export default function About() {
                       {proj.tech.map((t) => (
                         <span
                           key={t}
-                          className="text-xs bg-blue-500/10 text-blue-300 px-1.5 py-0.5 rounded border border-blue-500/20"
+                          className="text-xs bg-cyan-500/10 text-cyan-300 px-1.5 py-0.5 rounded border border-cyan-500/20"
                         >
                           {t}
                         </span>

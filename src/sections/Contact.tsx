@@ -12,18 +12,20 @@ export default function Contact() {
         }`}
     >
       <div className="max-w-xl">
-        <p className="text-sm font-mono text-blue-400 mb-3 tracking-widest uppercase">Contact</p>
-        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Contact Me</h2>
+        <p className="text-xs font-mono text-cyan-500 mb-3 tracking-[0.3em] uppercase border-l-2 border-cyan-500 pl-3">
+          Contact
+        </p>
+        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Let's talk.</h2>
         <p className="text-slate-400 mb-8 leading-relaxed">
           I'm looking for software engineering roles with H-1B sponsorship.
-          If you have an opportunity or just want to connect, please reach out.
+          If you have an opportunity or just want to connect, reach out.
         </p>
         <div className="space-y-4">
           <a
             href={"mailto:" + personalInfo.email}
-            className="flex items-center gap-3 text-slate-300 hover:text-white transition-colors"
+            className="flex items-center gap-3 text-slate-300 hover:text-cyan-300 transition-colors"
           >
-            <span className="font-mono text-sm bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg">email</span>
+            <span className="font-mono text-sm bg-white/[0.03] border border-white/8 px-3 py-1.5 rounded-lg">email</span>
             <span>{personalInfo.email}</span>
           </a>
 
@@ -31,14 +33,14 @@ export default function Contact() {
             href={personalInfo.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 text-slate-300 hover:text-white transition-colors"
+            className="flex items-center gap-3 text-slate-300 hover:text-cyan-300 transition-colors"
           >
-            <span className="font-mono text-sm bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg">github</span>
+            <span className="font-mono text-sm bg-white/[0.03] border border-white/8 px-3 py-1.5 rounded-lg">github</span>
             <span>github.com/YounghaKweon</span>
           </a>
 
           <div className="flex items-center gap-3 text-slate-500">
-            <span className="font-mono text-sm bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg">location</span>
+            <span className="font-mono text-sm bg-white/[0.03] border border-white/8 px-3 py-1.5 rounded-lg">location</span>
             <span>{personalInfo.location}</span>
           </div>
         </div>
