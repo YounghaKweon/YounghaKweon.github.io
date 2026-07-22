@@ -46,7 +46,7 @@ export const projects = [
     title: "AI Course Advisor",
     description: "NLP-powered chatbot that recommends Calvin University courses based on student preferences, validated with a pytest test suite.",
     tech: ["Python", "ML", "Gemini API"],
-    github: null,
+    github: "https://github.com/YounghaKweon/Course-Advisor",
     demo: null,
     highlight: "Full test suite with pytest.",
     inProgress: false,
@@ -66,5 +66,5 @@ export const currentProject = {
   title: "Course Advisor RAG Upgrade",
   description: "Rebuilding the AI Course Advisor on a RAG pipeline — embedding Calvin's full course catalog into a vector store so the chatbot retrieves semantically relevant courses before generating a response. Moves recommendations from LLM memory alone to answers grounded in real, up-to-date course data.",
   tech: ["Python", "RAG", "Gemini API", "Vector DB"],
-  github: null,
+  github: "https://github.com/YounghaKweon/course-advisor-v2",
 };

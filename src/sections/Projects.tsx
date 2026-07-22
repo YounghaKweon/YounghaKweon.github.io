@@ -26,7 +26,20 @@ export default function Projects() {
             </span>
             <span className="text-xs font-mono text-cyan-400 tracking-widest uppercase">Currently Building</span>
           </div>
-          <h3 className="font-semibold text-white text-lg mb-2">{currentProject.title}</h3>
+          <h3 className="font-semibold text-lg mb-2">
+            {currentProject.github ? (
+              <a
+                href={currentProject.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white hover:text-cyan-300 transition-colors"
+              >
+                {currentProject.title} →
+              </a>
+            ) : (
+              <span className="text-white">{currentProject.title}</span>
+            )}
+          </h3>
           <p className="text-sm text-slate-400 leading-relaxed mb-4">{currentProject.description}</p>
           <div className="flex flex-wrap gap-2">
             {currentProject.tech.map((t) => (
